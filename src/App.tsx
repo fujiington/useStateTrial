@@ -6,7 +6,7 @@ function App() {
 
   return (
     <>
-      <h1>Send a greeting to {name}</h1>
+      <h1>Send dine hilsner {name}</h1>
       <input
         type="text"
         value={name}
